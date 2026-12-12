@@ -1,0 +1,19 @@
+{
+  "algoritmo": "AES-256-GCM",
+  "segmentado_por_rol": true,
+  "roles": [
+    "OPERATIVO_CERO_PESOS",
+    "COMPRAS_SIN_CLABE",
+    "DIRECTIVO"
+  ],
+  "version_hash": "47e751194b29",
+  "archivos_cifrados_por_rol": {
+    "OPERATIVO_CERO_PESOS": 11,
+    "COMPRAS_SIN_CLABE": 15,
+    "DIRECTIVO": 21
+  },
+  "excluidos": [
+    "Portal_1306_Pruebas_Perfiles.html"
+  ],
+  "built_at": "2026-12-11 20:52:29"
+}
